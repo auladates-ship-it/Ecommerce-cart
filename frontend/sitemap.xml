@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <!-- Main Storefront Home -->
+  <url>
+    <loc>https://aulacart.com/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/gallery-harvest.jpg</image:loc>
+      <image:title>Aula Dates and Dry Fruits Erode - Royal Harvest Collection</image:title>
+      <image:caption>Authentic Al-Madinah Ajwa dates and premium dry fruits by Aula Dates and Dry Fruits, Erode</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/logo.png</image:loc>
+      <image:title>Aula Dates and Dry Fruits Official Logo</image:title>
+      <image:caption>Aula Dates and Dry Fruits, Erode, Tamil Nadu</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Category: Royal Al-Madinah & International Dates -->
+  <url>
+    <loc>https://aulacart.com/#dates</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/ajwa-dates.jpg</image:loc>
+      <image:title>Authentic Al-Madinah Ajwa Dates - Aula Dates Erode</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/medjool-dates.png</image:loc>
+      <image:title>California &amp; Jordan Medjool Dates - Aula Dates Erode</image:title>
+    </image:image>
+  </url>
+
+  <!-- Category: Premium Dry Fruits & Nuts -->
+  <url>
+    <loc>https://aulacart.com/#dry-fruits-nuts</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/cashew-w240.jpg</image:loc>
+      <image:title>Premium Cashew Nuts W240 Grade - Aula Dates Erode</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/california-almonds.jpg</image:loc>
+      <image:title>Crisp California Almonds Nonpareil - Aula Dates Erode</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/kashmiri-walnuts.jpg</image:loc>
+      <image:title>Snow-White Kashmiri Walnuts - Aula Dates Erode</image:title>
+    </image:image>
+  </url>
+
+  <!-- Category: Exotic Figs & Sun-Dried Raisins -->
+  <url>
+    <loc>https://aulacart.com/#figs-raisins</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/afghan-figs.jpg</image:loc>
+      <image:title>Afghan Heritage Golden Anjeer Figs - Aula Dates Erode</image:title>
+    </image:image>
+  </url>
+
+  <!-- Category: Superfood Seeds -->
+  <url>
+    <loc>https://aulacart.com/#superfood-seeds</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/sunflower-seeds.jpg</image:loc>
+      <image:title>Raw Sunflower and Superfood Seeds - Aula Dates Erode</image:title>
+    </image:image>
+  </url>
+
+  <!-- Category: Dried Berries & Fruits -->
+  <url>
+    <loc>https://aulacart.com/#dried-berries-fruits</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/dried-cranberries.jpg</image:loc>
+      <image:title>Antioxidant Rich Dried Cranberries - Aula Dates Erode</image:title>
+    </image:image>
+  </url>
+
+  <!-- Category: Luxury Gift Boxes & Festive Hampers -->
+  <url>
+    <loc>https://aulacart.com/#gift-boxes</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://aulacart.com/assets/products/royal-gift-chest.jpg</image:loc>
+      <image:title>Royal Heritage Gift Chest - Aula Dates Erode</image:title>
+    </image:image>
+  </url>
+
+  <!-- Erode Physical Storefront & Contact -->
+  <url>
+    <loc>https://aulacart.com/#erode-store</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+</urlset>

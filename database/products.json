@@ -1,0 +1,2190 @@
+[
+  {
+    "id": 1,
+    "name": "Medjool Dates",
+    "category": "Dates",
+    "tagline": "Soft, fleshy & rich in natural caramel",
+    "badge": "Royal Harvest",
+    "price": 2000,
+    "originalPrice": 2500,
+    "rating": 4.9,
+    "reviewsCount": 312,
+    "image": "assets/products/medjool-dates.jpg",
+    "gallery": [
+      "assets/products/medjool-dates.jpg"
+    ],
+    "origin": "Jordan Valley & Premium California Groves",
+    "description": "Handpicked from certified heritage groves in Saudi Arabia & California at optimum sun-ripened maturity. Each Medjool date is sorted by hand, ensuring only plump, soft fruits reach your table.",
+    "tasteTexture": "Rich, caramel-like sweetness with a velvety, melt-in-the-mouth bite. A generous centrepiece for festive sharing and daily vitality.",
+    "features": [
+      "Plump, soft king-size dates with natural caramel sweetness",
+      "Handpicked and triple-stage quality certified",
+      "100% natural, no artificial sugar or preservatives",
+      "Nitrogen-flushed packaging preserving optimum softness",
+      "FSSAI Grade AAA certified for purity and hygiene",
+      "Ideal for pre-workout energy, desserts, and royal gifting"
+    ],
+    "storage": "Store in a cool, dry place in an airtight jar. Refrigerate after opening for lasting freshness.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 2,
+    "name": "Ajwa Dates",
+    "category": "Dates",
+    "tagline": "Sacred dark dates with fine herbal undertones",
+    "badge": "Sacred Harvest",
+    "price": 1200,
+    "originalPrice": 1500,
+    "rating": 5,
+    "reviewsCount": 284,
+    "image": "assets/products/ajwa-dates.jpg",
+    "gallery": [
+      "assets/products/ajwa-dates.jpg"
+    ],
+    "origin": "Al-Madinah Al-Munawwarah, Saudi Arabia",
+    "description": "Revered globally for its spiritual tradition and cardiac wellness qualities. Authentic Madinah Ajwa with deep prune-black skin and fine white micro-ridges.",
+    "tasteTexture": "Delicate, smooth, mildly sweet with subtle hints of honey and liquorice.",
+    "features": [
+      "Authentic Madinah origin with certificate of provenance",
+      "Rich in essential minerals, polyphenols and dietary fibre",
+      "Hand-graded for size, dryness and clean wrinkle definition",
+      "Hygienically sealed under strict cold-chain supervision"
+    ],
+    "storage": "Keep in a cool, dry place away from direct sunlight.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 3,
+    "name": "Safawi Dates",
+    "category": "Dates",
+    "tagline": "Glossy dark dates, wonderfully chewy & energising",
+    "badge": "Daily Wellness",
+    "price": 900,
+    "originalPrice": 1125,
+    "rating": 4.8,
+    "reviewsCount": 196,
+    "image": "assets/products/safawi-dates.jpg",
+    "gallery": [
+      "assets/products/safawi-dates.jpg"
+    ],
+    "origin": "Madinah Region, Saudi Arabia",
+    "description": "Famous for its deep black hue, satisfying chewiness, and rich iron content. An essential superfood date favored for daily family snacking.",
+    "tasteTexture": "Medium sweetness, firm exterior with a delightfully chewy, satisfying pulp.",
+    "features": [
+      "Rich in potassium, magnesium, and natural iron",
+      "Long shelf life without losing its characteristic chew",
+      "Direct orchard harvest, pesticide-free"
+    ],
+    "storage": "Store in a cool pantry or refrigerator.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 4,
+    "name": "Mabroom Dates",
+    "category": "Dates",
+    "tagline": "Slender amber dates with dense, toffee-like chew",
+    "badge": "Artisanal Selection",
+    "price": 1200,
+    "originalPrice": 1500,
+    "rating": 4.9,
+    "reviewsCount": 168,
+    "image": "assets/products/mabroom-dates.jpg",
+    "gallery": [
+      "assets/products/mabroom-dates.jpg"
+    ],
+    "origin": "Al-Ula & Madinah Valley, Saudi Arabia",
+    "description": "Distinctively long and slender with a golden-amber glow. Mabroom dates are revered for their firm skin and prolonged toffee-sweet finish.",
+    "tasteTexture": "Subtle pleasant sweetness, dense toffee-like texture that lingers pleasantly.",
+    "features": [
+      "Signature elongated fruit profile with taut, translucent skin",
+      "Zero added sugars, naturally dried on the palm tree",
+      "Perfect partner for black coffee and herbal tea"
+    ],
+    "storage": "Store in an airtight container in a dry, cool environment.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 5,
+    "name": "Mazafati A Grade Dates",
+    "category": "Dates",
+    "tagline": "Juicy, dark black silk dates with lush nectar pulp",
+    "badge": "Super Soft",
+    "price": 500,
+    "originalPrice": 625,
+    "rating": 4.9,
+    "reviewsCount": 220,
+    "image": "assets/products/mazafati-dates.jpg",
+    "gallery": [
+      "assets/products/mazafati-dates.jpg"
+    ],
+    "origin": "Bam Oasis Heritage Groves",
+    "description": "Known affectionately as Kimia dates, our A-Grade Mazafati are harvested in cool night breezes to preserve their exceptionally juicy, melt-in-mouth nectar.",
+    "tasteTexture": "Ultra-soft, silky texture bursting with rich, molasses-caramel juice.",
+    "features": [
+      "Maximum natural moisture content for effortless eating",
+      "Stored and shipped under strict chilled temperature controls",
+      "Wonderful natural sweetener for smoothies and children's nutrition"
+    ],
+    "storage": "Must be refrigerated (0°C to 4°C) to maintain optimum moisture.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 53,
+    "name": "Khenaizi Dates",
+    "category": "Dates",
+    "tagline": "Glossy Arabian dates with amber caps and succulent honeyed pulp",
+    "badge": "Arabian Heritage",
+    "price": 600,
+    "originalPrice": 750,
+    "rating": 4.9,
+    "reviewsCount": 185,
+    "image": "assets/products/khenaizi-dates.jpg",
+    "gallery": [
+      "assets/products/khenaizi-dates.jpg"
+    ],
+    "origin": "Heritage Arabian Groves",
+    "description": "Celebrated across Oman and the Arabian Peninsula for their deep mahogany-black sheen and distinct golden caps. Khenaizi dates feature a tender, thick flesh with a rich molasses-caramel finish.",
+    "tasteTexture": "Luscious, soft chew with a balanced, honey-sweet nectar aroma.",
+    "features": [
+      "100% naturally tree-ripened with zero added sugars or preservatives",
+      "Abundant in natural potassium, dietary fibre, and vitality nutrients",
+      "A revered Arabian hospitality staple served alongside cardamom coffee"
+    ],
+    "storage": "Store in an airtight container in a cool, dry place or refrigerate.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 6,
+    "name": "Almond Regular",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Crunchy California nonpareil almonds with nutty sweetness",
+    "badge": "High Protein",
+    "price": 1400,
+    "originalPrice": 1750,
+    "rating": 4.8,
+    "reviewsCount": 180,
+    "image": "assets/products/almond-regular.png",
+    "gallery": [
+      "assets/products/almond-regular.png"
+    ],
+    "origin": "Central Valley, California, USA",
+    "description": "Sun-dried California Nonpareil almonds with smooth, uniform kernels and sweet nuttiness. Ideal for morning soaking, trail mixes, and almond milk.",
+    "tasteTexture": "Crisp, buttery crunch with a mildly sweet, clean nutty finish.",
+    "features": [
+      "100% whole unbroken kernels, zero bitter almonds",
+      "Packed with Vitamin E, plant protein, and dietary fibre",
+      "Unpasteurised and naturally sun-dried"
+    ],
+    "storage": "Store in an airtight jar in a cool, moisture-free pantry.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 7,
+    "name": "Almond Jumbo",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "King-sized mammoth California almonds with maximum crunch",
+    "badge": "Mammoth Grade",
+    "price": 1600,
+    "originalPrice": 2000,
+    "rating": 4.9,
+    "reviewsCount": 142,
+    "image": "assets/products/almond-jumbo.png",
+    "gallery": [
+      "assets/products/almond-jumbo.png"
+    ],
+    "origin": "Select California Reserves, USA",
+    "description": "Our top-tier jumbo almonds are selected from the largest 18/20 grade kernels. Substantially larger, sweeter, and denser than standard almonds.",
+    "tasteTexture": "Deep, satisfying snap with rich natural oils and creamy almond sweetness.",
+    "features": [
+      "Hand-sorted mammoth 18/20 size specification",
+      "High natural oil content for superior memory and skin health",
+      "Nitrogen-flushed pack ensuring zero oxidation"
+    ],
+    "storage": "Store airtight in a cool, dry place.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 8,
+    "name": "Walnut Kernals",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Snow-white Chilean walnut halves packed with brain-boosting Omega-3",
+    "badge": "Extra Light Halves",
+    "price": 2000,
+    "originalPrice": 2500,
+    "rating": 4.9,
+    "reviewsCount": 175,
+    "image": "assets/products/walnut-kernals.jpg",
+    "gallery": [
+      "assets/products/walnut-kernals.jpg"
+    ],
+    "origin": "Chile",
+    "description": "Premium Chilean snow-white walnut halves with zero bitterness. Hand-cracked from pristine orchard trees to preserve delicate plant-based Omega-3 fatty acids.",
+    "tasteTexture": "Buttery, smooth, with a delicate earthy sweetness and no astringency.",
+    "features": [
+      "Over 85% full intact halves (Akhrot Giri)",
+      "High concentration of plant-derived Omega-3 (ALA)",
+      "Unbleached, vacuum-packed to prevent rancidity"
+    ],
+    "storage": "Store in the refrigerator to keep delicate natural oils fresh.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 9,
+    "name": "Cashew W320",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Standard grade whole cashews, naturally sweet & creamy",
+    "badge": "Everyday Choice",
+    "price": 1000,
+    "originalPrice": 1250,
+    "rating": 4.8,
+    "reviewsCount": 160,
+    "image": "assets/products/cashew-whole-w320.jpg",
+    "gallery": [
+      "assets/products/cashew-whole-w320.jpg"
+    ],
+    "origin": "Mangalore & Konkan Coast, India",
+    "description": "The gold standard for whole cashew nuts. Our W320 grade guarantees 300 to 320 whole kernels per pound, evenly dried with a pleasant ivory hue.",
+    "tasteTexture": "Creamy, mild sweetness with an authentic tender crunch.",
+    "features": [
+      "Certified W320 whole kernels, zero scorching",
+      "Excellent source of plant protein and healthy monounsaturated fats",
+      "Versatile for curries, garnishing, and wholesome snacking"
+    ],
+    "storage": "Store in an airtight container in a dry place.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 10,
+    "name": "Cashew W240",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "King-sized jumbo whole cashews with luxurious buttery richness",
+    "badge": "Jumbo Grade",
+    "price": 1100,
+    "originalPrice": 1375,
+    "rating": 4.9,
+    "reviewsCount": 188,
+    "image": "assets/products/cashew-whole-w320.jpg",
+    "gallery": [
+      "assets/products/cashew-whole-w320.jpg"
+    ],
+    "origin": "Goa & South Canara, India",
+    "description": "Large, bold W240 grade cashews with only 220 to 240 kernels per pound. Noticeably plumper with an unmistakable buttery decadence.",
+    "tasteTexture": "Rich, luscious, ultra-buttery with a firm, satisfying bite.",
+    "features": [
+      "Selected large-grain jumbo whole cashews",
+      "Hand-graded for immaculate ivory colour and shape",
+      "Top choice for royal festive hampers and gourmet gifting"
+    ],
+    "storage": "Keep in an airtight jar away from humidity.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 11,
+    "name": "Cashew JH (2pc)",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Clean split cashew halves, ideal for cooking & roasting",
+    "badge": "Best Value",
+    "price": 950,
+    "originalPrice": 1188,
+    "rating": 4.7,
+    "reviewsCount": 95,
+    "image": "assets/products/cashew-jh-2pc.jpg",
+    "gallery": [
+      "assets/products/cashew-whole-w320.jpg"
+    ],
+    "origin": "Kerala & Karnataka Coast, India",
+    "description": "Jumbo Half (JH) 2-piece split cashews offering the same sweet creamy flavour as whole kernels at a cost-effective price point.",
+    "tasteTexture": "Tender, nutty, ideal for pan-roasting with ghee or curry bases.",
+    "features": [
+      "Evenly split two-piece jumbo halves",
+      "Clean, unblemished and ready for culinary preparations",
+      "Great value for everyday home kitchens and sweet makers"
+    ],
+    "storage": "Store airtight in a cool dry area.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 12,
+    "name": "Cashew LWP (4PC)",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Large white pieces (4pc), perfect for gravies & kaju katli",
+    "badge": "Chef Choice",
+    "price": 850,
+    "originalPrice": 1063,
+    "rating": 4.7,
+    "reviewsCount": 82,
+    "image": "assets/products/cashew-lwp-4pc.jpg",
+    "gallery": [
+      "assets/products/cashew-whole-w320.jpg"
+    ],
+    "origin": "Goa & Maharashtra Coast, India",
+    "description": "Large White Pieces (LWP) broken into 4 parts. Clean, white, and unroasted. The secret ingredient of master chefs for silken gravies and sweets.",
+    "tasteTexture": "Rich, creamy, readily blends into smooth nut pastes.",
+    "features": [
+      "Even 4-piece cuts, free of dust and shells",
+      "Blends smoothly into creamy North Indian gravies and desserts",
+      "Economical bulk kitchen essential"
+    ],
+    "storage": "Store in an airtight container.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 13,
+    "name": "Cashew SP (8PC)",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Small cashew pieces (8pc) for bakery, toppings & confectionery",
+    "badge": "Baking Essential",
+    "price": 700,
+    "originalPrice": 875,
+    "rating": 4.6,
+    "reviewsCount": 65,
+    "image": "assets/products/cashew-sp-8pc.jpg",
+    "gallery": [
+      "assets/products/cashew-whole-w320.jpg"
+    ],
+    "origin": "Karnataka, India",
+    "description": "Small Pieces (SP) divided into 8 parts. Clean, white, and ideal for sprinkling onto ice creams, biscuits, barfis, and pulao.",
+    "tasteTexture": "Delicate crunch with sweet cashew flavour in every tiny bite.",
+    "features": [
+      "Evenly chopped small cashew bits ready to use",
+      "Zero sorting required, free of shell residue",
+      "Affordable kitchen workhorse for home bakers"
+    ],
+    "storage": "Airtight container in a dry location.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 58,
+    "name": "Cashew BB (Baby Bits)",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Fine baby cashew bits (BB) ideal for kheer, gravies & confectionery",
+    "badge": "Chef's Value",
+    "price": 600,
+    "originalPrice": 750,
+    "rating": 4.6,
+    "reviewsCount": 54,
+    "image": "assets/products/cashew-bb.jpg",
+    "gallery": [
+      "assets/products/cashew-bb.jpg"
+    ],
+    "origin": "Karnataka, India",
+    "description": "Cashew Baby Bits (BB) are finely broken natural cashew kernels with rich creamy flavour. Clean, unroasted, and ready to blend into kheer, halwa, rich gravies, biscuits, and ice cream toppings.",
+    "tasteTexture": "Naturally sweet, creamy cashew richness in finely crushed crunch-ready pieces.",
+    "features": [
+      "Pure natural unroasted cashew baby bits",
+      "Zero shell residue, thoroughly cleaned and graded",
+      "Ideal for Indian sweets, desserts, bakery, and thick gravies"
+    ],
+    "storage": "Airtight container in a cool, dry place.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 14,
+    "name": "Cashew Pepper",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Slow-roasted jumbo cashews tossed in crushed Malabar black pepper",
+    "badge": "Spicy & Savoury",
+    "price": 1100,
+    "originalPrice": 1375,
+    "rating": 4.9,
+    "reviewsCount": 154,
+    "image": "assets/products/cashew-pepper.png",
+    "gallery": [
+      "assets/products/cashew-pepper.png"
+    ],
+    "origin": "Western Ghats, India",
+    "description": "Premium jumbo whole cashews dry-roasted to a golden hue and seasoned with stone-ground Tellicherry black pepper and pink Himalayan salt.",
+    "tasteTexture": "Crisp crunch opening into a warm, aromatic peppery zing.",
+    "features": [
+      "Zero oil roasting process for clean snacking",
+      "Authentic freshly ground Kerala black pepper",
+      "Addictive evening tea and beverage accompaniment"
+    ],
+    "storage": "Seal tightly after opening to preserve peppery aroma.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 15,
+    "name": "Cashew Chilli",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Fiery roasted cashews coated with tangy Kashmiri red chilli & chaat masala",
+    "badge": "Zesty & Spicy",
+    "price": 1100,
+    "originalPrice": 1375,
+    "rating": 4.9,
+    "reviewsCount": 138,
+    "image": "assets/products/cashew-chilli.png",
+    "gallery": [
+      "assets/products/cashew-chilli.png"
+    ],
+    "origin": "Goa & Maharashtra, India",
+    "description": "Bold whole cashews dry roasted with spicy Kashmiri chilli, amchur, and fragrant desi spices. A punchy balance of heat, tang, and buttery nuttiness.",
+    "tasteTexture": "Spicy, tangy initial bite followed by smooth, calming cashew creaminess.",
+    "features": [
+      "Signature spice rub made with real ground whole spices",
+      "Low sodium, roasted without hydrogenated oils",
+      "Top selling party and celebration cocktail snack"
+    ],
+    "storage": "Keep in a tightly sealed container away from moisture.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 16,
+    "name": "Pista Roasted & Salted",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Naturally opened California pistachios lightly tossed in sea salt",
+    "badge": "Top Seller",
+    "price": 2200,
+    "originalPrice": 2750,
+    "rating": 4.9,
+    "reviewsCount": 240,
+    "image": "assets/products/pista-roasted-shell.jpg",
+    "gallery": [
+      "assets/products/pista-roasted-shell.jpg"
+    ],
+    "origin": "San Joaquin Valley, California, USA",
+    "description": "Sun-ripened in-shell pistachios with natural smiling splits. Dry-roasted with just a hint of sea salt to accentuate the vibrant green kernel.",
+    "tasteTexture": "Crisp snap, savoury sea-salt crunch with rich nutty pistachio sweetness.",
+    "features": [
+      "100% naturally opened shells for effortless de-shelling",
+      "Vibrant emerald and purple anthocyanin-rich kernels",
+      "High in lutein and zeaxanthin for eye health"
+    ],
+    "storage": "Store in an airtight container to keep shells crisp.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 17,
+    "name": "Pista Kernals",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Vibrant emerald shelled pistachio kernels ready for baking & royal sweets",
+    "badge": "Pure Kernel",
+    "price": 3200,
+    "originalPrice": 4000,
+    "rating": 4.9,
+    "reviewsCount": 110,
+    "image": "assets/products/pista-kernals.jpg",
+    "gallery": [
+      "assets/products/pista-kernals.jpg"
+    ],
+    "origin": "Kerman Orchards, Iran",
+    "description": "100% raw shelled pistachio kernels without shells. Intensely green and aromatic, perfect for kulfi, baklava, biryani garnishing, and luxury chocolates.",
+    "tasteTexture": "Tender, buttery, sweet and deeply aromatic.",
+    "features": [
+      "Zero shell weight — pure edible green kernels",
+      "Hand-selected for uniform green coloration",
+      "Unsalted and unroasted for versatile cooking"
+    ],
+    "storage": "Refrigerate in an airtight container.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": true
+  },
+  {
+    "id": 18,
+    "name": "Hazelnut",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Slow-roasted Turkish hazelnuts with a rich, nutty cocoa affinity",
+    "badge": "Rich in Folate",
+    "price": 3200,
+    "originalPrice": 4000,
+    "rating": 4.8,
+    "reviewsCount": 94,
+    "image": "assets/products/hazelnut.jpg",
+    "gallery": [
+      "assets/products/hazelnut.jpg"
+    ],
+    "origin": "Black Sea Coast, Turkey",
+    "description": "Globular, fragrant hazelnuts lightly roasted to shed their outer skins and release deep natural oils. The soulmate of dark chocolate and artisanal baking.",
+    "tasteTexture": "Crisp, deeply aromatic with a round, warm earthy sweetness.",
+    "features": [
+      "Giresun quality standard from Turkey's finest orchards",
+      "Packed with Vitamin E, manganese, and antioxidants",
+      "Flawlessly roasted and peeled"
+    ],
+    "storage": "Store in a cool, airtight pantry jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": true
+  },
+  {
+    "id": 19,
+    "name": "Brazilnut",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "Mammoth Amazonian whole nuts, nature's richest source of selenium",
+    "badge": "Super Immunity",
+    "price": 3200,
+    "originalPrice": 4000,
+    "rating": 4.9,
+    "reviewsCount": 88,
+    "image": "assets/products/brazilnut-studio.png",
+    "gallery": [
+      "assets/products/brazilnut-studio.png"
+    ],
+    "origin": "Wild Amazon Rainforest, Bolivia & Brazil",
+    "description": "Wild-harvested from towering rainforest trees. Just two Brazil nuts supply 100% of your daily required selenium for thyroid and immune function.",
+    "tasteTexture": "Exceptionally dense, buttery, and smooth with a mild coconut-like richness.",
+    "features": [
+      "Sustainably wild-harvested by Amazonian indigenous communities",
+      "Highest natural food source of organic selenium",
+      "Unrefined and raw to protect vital enzymes"
+    ],
+    "storage": "Store in a refrigerator in an airtight container.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 20,
+    "name": "Macadamia Nuts",
+    "category": "Dry Fruits & Nuts",
+    "tagline": "The queen of nuts — velvety, creamy & melt-in-the-mouth indulgence",
+    "badge": "Ultra Luxury",
+    "price": 3200,
+    "originalPrice": 4000,
+    "rating": 5,
+    "reviewsCount": 76,
+    "image": "assets/products/macadamia-nuts.png",
+    "gallery": [
+      "assets/products/macadamia-nuts.png"
+    ],
+    "origin": "Queensland Subtropical Groves, Australia",
+    "description": "Renowned as the most luxurious nut in the world. Whole Style-1 macadamias boasting an incredible 75% natural heart-healthy oil content.",
+    "tasteTexture": "Silky, delicate crunch that melts into pure, velvety cream.",
+    "features": [
+      "Style 1 whole unbroken jumbo kernels",
+      "Highest level of heart-protective monounsaturated fats",
+      "Lightly dry roasted without salt"
+    ],
+    "storage": "Keep in a cool, airtight container in the fridge.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 21,
+    "name": "Fig Small",
+    "category": "Figs & Raisins",
+    "tagline": "Bite-sized Turkish dried figs, chewy with delightful seed crunch",
+    "badge": "High Fibre",
+    "price": 900,
+    "originalPrice": 1125,
+    "rating": 4.8,
+    "reviewsCount": 112,
+    "image": "assets/products/fig-small.jpg",
+    "gallery": [
+      "assets/products/fig-jumbo.jpg"
+    ],
+    "origin": "Aydin Valley, Turkey",
+    "description": "Naturally sun-cured small Anjeer garland figs. Compact, chewy, and loaded with essential digestive fibre and plant calcium.",
+    "tasteTexture": "Honeyed fig sweetness with a pleasant interior seed crunch.",
+    "features": [
+      "Naturally dried without chemical sulphur dioxide bleaching",
+      "Excellent traditional remedy for digestion and bone strength",
+      "Thread garland packed to maintain shape"
+    ],
+    "storage": "Store in a cool, moisture-proof jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": true
+  },
+  {
+    "id": 22,
+    "name": "Fig Medium",
+    "category": "Figs & Raisins",
+    "tagline": "Golden amber medium figs with moist, jammy seed pulp",
+    "badge": "Golden Grade",
+    "price": 1200,
+    "originalPrice": 1500,
+    "rating": 4.8,
+    "reviewsCount": 135,
+    "image": "assets/products/fig-medium.jpg",
+    "gallery": [
+      "assets/products/fig-jumbo.jpg"
+    ],
+    "origin": "Izmir Orchards, Turkey",
+    "description": "Plump, golden-amber medium figs with balanced moisture and sweet honeyed nectar. Excellent for soaking in milk overnight.",
+    "tasteTexture": "Soft skin, rich jammy centre with signature crackling seeds.",
+    "features": [
+      "Hand-graded for uniform 40–45mm diameter",
+      "Rich in iron, potassium, and digestive prebiotic fibre",
+      "No added glucose or artificial glossing agents"
+    ],
+    "storage": "Store airtight in a dry, dark cupboard.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": true
+  },
+  {
+    "id": 23,
+    "name": "Fig Jumbo",
+    "category": "Figs & Raisins",
+    "tagline": "Royal mammoth garland figs, extra fleshy with supreme honey nectar",
+    "badge": "Royal Jumbo",
+    "price": 1500,
+    "originalPrice": 1875,
+    "rating": 5,
+    "reviewsCount": 164,
+    "image": "assets/products/fig-jumbo.jpg",
+    "gallery": [
+      "assets/products/fig-jumbo.jpg"
+    ],
+    "origin": "Select Aegean Foothills, Turkey",
+    "description": "Our crowning fig harvest: mammoth Grade 1 jumbo Anjeer with thick, succulent walls and a rich golden-amber interior.",
+    "tasteTexture": "Luxuriously thick, chewy, with deep floral honey sweetness.",
+    "features": [
+      "Largest available grade (>50mm size)",
+      "Traditional garland strung packing",
+      "Premium choice for festive gifting and pregnant mothers"
+    ],
+    "storage": "Keep in an airtight jar in a cool pantry.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": true
+  },
+  {
+    "id": 24,
+    "name": "Yellow Grapes",
+    "category": "Figs & Raisins",
+    "tagline": "Golden Afghan Kishmish, long, sweet & burst of fruit sunshine",
+    "badge": "Natural Sweet",
+    "price": 700,
+    "originalPrice": 875,
+    "rating": 4.8,
+    "reviewsCount": 140,
+    "image": "assets/products/yellow-grapes.jpg",
+    "gallery": [
+      "assets/products/yellow-grapes.jpg"
+    ],
+    "origin": "Kandahar & Sangin Valleys, Afghanistan",
+    "description": "Slender, elongated golden Afghan Kishmish shade-dried in traditional brick kishmish khanas. Unmatched natural sweetness with zero seeds.",
+    "tasteTexture": "Tender, juicy, with a delicate citrus-honey finish.",
+    "features": [
+      "Long slender seedless golden berries",
+      "Rich in natural fruit fructose, iron, and boron",
+      "Perfect for kheer, biryani, and children's snack boxes"
+    ],
+    "storage": "Store in an airtight jar to preserve softness.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 25,
+    "name": "Black Raisins Seed",
+    "category": "Figs & Raisins",
+    "tagline": "Sun-cured dark Kali Draksh with seeds, revered for Ayurvedic wellness",
+    "badge": "Ayurvedic Classic",
+    "price": 700,
+    "originalPrice": 875,
+    "rating": 4.9,
+    "reviewsCount": 122,
+    "image": "assets/products/black-raisins-seed.jpg",
+    "gallery": [
+      "assets/products/black-raisins-seed.jpg"
+    ],
+    "origin": "Nashik & Sangli, India",
+    "description": "Traditional seeded black raisins (Kali Draksh) sun-dried on vine racks. Highly regarded in Ayurveda for purifying blood and boosting haemoglobin.",
+    "tasteTexture": "Rich tart-sweet profile with a crunchy edible seed centre.",
+    "features": [
+      "Natural sun-dried dark purple skin loaded with antioxidants",
+      "High natural iron and resveratrol content",
+      "Classic ingredient for overnight water soaking therapy"
+    ],
+    "storage": "Airtight container in a cool spot.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 26,
+    "name": "Black Raisins Seedless",
+    "category": "Figs & Raisins",
+    "tagline": "Plump seedless dark raisins, deeply sweet & rich in iron",
+    "badge": "Seedless Delight",
+    "price": 700,
+    "originalPrice": 875,
+    "rating": 4.8,
+    "reviewsCount": 155,
+    "image": "assets/products/black-raisins-seedless.jpg",
+    "gallery": [
+      "assets/products/black-raisins-seedless.jpg"
+    ],
+    "origin": "Solapur, Maharashtra, India",
+    "description": "Juicy, 100% seedless black grapes sun-cured to perfection. Deep purplish-black skin with a soft, jammy chew and intense berry sweetness.",
+    "tasteTexture": "Chewy, juicy, deep natural sweetness without any seed interference.",
+    "features": [
+      "Seedless convenience for cereal, baking, and direct snacking",
+      "Excellent natural energy booster for athletic training",
+      "Cleaned and destemmed under optical sorters"
+    ],
+    "storage": "Keep in a cool, airtight jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 27,
+    "name": "Makhana",
+    "category": "Superfood Seeds",
+    "tagline": "Handpicked royal foxnuts, light, crispy & packed with plant protein",
+    "badge": "Low Calorie",
+    "price": 1300,
+    "originalPrice": 1625,
+    "rating": 4.9,
+    "reviewsCount": 198,
+    "image": "assets/products/makhana.png",
+    "gallery": [
+      "assets/products/makhana.png"
+    ],
+    "origin": "Mithila Region, Bihar, India",
+    "description": "Directly harvested from fresh water ponds of Bihar. Hand-popped 5-Suta jumbo Phool Makhana, naturally gluten-free and low on the glycemic index.",
+    "tasteTexture": "Airy, crisp, delightfully crunchy when dry roasted in ghee.",
+    "features": [
+      "Premium 5-Suta and 6-Suta size jumbo popped lotus seeds",
+      "Zero cholesterol, low sodium, ideal for fasting and diabetic snacking",
+      "Hand-sorted to eliminate hard unpopped shells"
+    ],
+    "storage": "Store in an airtight container to keep perfectly crisp.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 28,
+    "name": "Pumpkin Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Raw emerald green pepitas loaded with zinc & magnesium",
+    "badge": "Zinc Rich",
+    "price": 800,
+    "originalPrice": 1000,
+    "rating": 4.9,
+    "reviewsCount": 165,
+    "image": "assets/products/pumpkin-seed.jpg",
+    "gallery": [
+      "assets/products/pumpkin-seed.jpg"
+    ],
+    "origin": "Styria, Austria & Selected Farms",
+    "description": "Plump, vibrant green hull-less pumpkin pepitas. A powerhouse of natural dietary zinc, healthy fats, and tryptophan for restorative sleep.",
+    "tasteTexture": "Crisp, mild, nutty flavour that pairs beautifully with salads and smoothies.",
+    "features": [
+      "Grade AAA whole unbroken green kernels",
+      "Supports prostate, heart, and metabolic health",
+      "Raw and unroasted to preserve living enzymes"
+    ],
+    "storage": "Keep in a cool, airtight container.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": true
+  },
+  {
+    "id": 29,
+    "name": "Sunflower Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Shelled raw sunflower kernels bursting with Vitamin E",
+    "badge": "Heart Vitality",
+    "price": 400,
+    "originalPrice": 500,
+    "rating": 4.7,
+    "reviewsCount": 110,
+    "image": "assets/products/sunflower-seed.jpg",
+    "gallery": [
+      "assets/products/sunflower-seed.jpg"
+    ],
+    "origin": "Ukraine & Selected Indian Crops",
+    "description": "Shelled, cleaned grey-white sunflower seeds. One of nature's most concentrated sources of Vitamin E and selenium for glowing skin.",
+    "tasteTexture": "Delicate nutty crunch with a mellow, soothing earthiness.",
+    "features": [
+      "100% de-hulled clean whole kernels",
+      "Powerful antioxidant protection against cellular stress",
+      "Great for homemade granola and bakery breads"
+    ],
+    "storage": "Store in a cool dry pantry jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": true
+  },
+  {
+    "id": 30,
+    "name": "Chia Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Organic black chia seeds with astronomical Omega-3 & soluble fibre",
+    "badge": "Super Hydration",
+    "price": 500,
+    "originalPrice": 625,
+    "rating": 4.9,
+    "reviewsCount": 210,
+    "image": "assets/products/chia-seed.jpg",
+    "gallery": [
+      "assets/products/chia-seed.jpg"
+    ],
+    "origin": "Andean Foothills, Bolivia",
+    "description": "Ancient Aztec superfood seeds capable of absorbing 12x their weight in water. Ideal for overnight chia puddings, weight management, and hydration.",
+    "tasteTexture": "Subtle neutral taste that swells into a soothing gel in liquids.",
+    "features": [
+      "Highest vegetable source of Omega-3 ALA",
+      "Stabilises blood sugar and extends satiety",
+      "Triple-cleaned, 99.9% purity certified"
+    ],
+    "storage": "Store in a sealed jar in a cool place.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": true
+  },
+  {
+    "id": 31,
+    "name": "Sabja Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Natural sweet basil seeds, instant cooling agent & digestive detox",
+    "badge": "Cooling Tonic",
+    "price": 400,
+    "originalPrice": 500,
+    "rating": 4.8,
+    "reviewsCount": 130,
+    "image": "assets/products/sabja-seed.jpg",
+    "gallery": [
+      "assets/products/sabja-seed.jpg"
+    ],
+    "origin": "Madhya Pradesh & Gujarat, India",
+    "description": "Tiny jet-black sweet basil seeds (Falooda seeds). Swells in water within 5 minutes into a transparent cooling jelly that calms body heat and acidity.",
+    "tasteTexture": "Mild herbal undertone with a fun, translucent gelatinous pop.",
+    "features": [
+      "Classic Ayurvedic remedy for summer body heat and GERD",
+      "Expands in water within 3–5 minutes",
+      "Essential for faloodas, lemonades, and coconut water"
+    ],
+    "storage": "Airtight container away from moisture.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 32,
+    "name": "Flac Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Golden-brown roasted flax seeds packed with lignans & heart health",
+    "badge": "Omega Power",
+    "price": 300,
+    "originalPrice": 375,
+    "rating": 4.7,
+    "reviewsCount": 98,
+    "image": "assets/products/flac-seed.jpg",
+    "gallery": [
+      "assets/products/flac-seed.jpg"
+    ],
+    "origin": "Rajasthan, India",
+    "description": "Gently roasted golden-brown Alsi seeds. Rich in plant lignans and soluble mucilage fibre that supports healthy cholesterol and gut microbiome.",
+    "tasteTexture": "Nutty, toasted crunch with a pleasant sesame-like aroma.",
+    "features": [
+      "Gently dry-roasted to neutralise anti-nutrients and boost bioavailability",
+      "World's top source of protective dietary lignans",
+      "Grind into roti dough or sprinkle onto curd and salads"
+    ],
+    "storage": "Store in a cool, airtight jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 33,
+    "name": "Watermelon Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Shelled creamy Tarbooj Magaz kernels, rich in plant zinc & copper",
+    "badge": "Magaz Kernel",
+    "price": 900,
+    "originalPrice": 1125,
+    "rating": 4.8,
+    "reviewsCount": 85,
+    "image": "assets/products/cucumber-seed.jpg",
+    "gallery": [
+      "assets/products/cucumber-seed.jpg"
+    ],
+    "origin": "Rajasthan & Karnataka, India",
+    "description": "Shelled watermelon seeds (Char Magaz) with flat, creamy kernels. Widely prized in royal Mughlai cooking and energy bar formulations.",
+    "tasteTexture": "Subtle, buttery crunch with mild nutty sweetness.",
+    "features": [
+      "100% de-hulled whole seeds, machine sorted",
+      "Rich in copper, manganese, and essential amino acids",
+      "Blend into rich curry bases or toss in trail mix"
+    ],
+    "storage": "Store in an airtight container.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 34,
+    "name": "Cucumber Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Delicate Kheera Magaz seeds, refreshing & cooling for brain vitality",
+    "badge": "Brain Tonic",
+    "price": 900,
+    "originalPrice": 1125,
+    "rating": 4.7,
+    "reviewsCount": 72,
+    "image": "assets/products/cucumber-seed.jpg",
+    "gallery": [
+      "assets/products/cucumber-seed.jpg"
+    ],
+    "origin": "Punjab & Haryana, India",
+    "description": "Tiny, delicate shelled cucumber seeds (Kheera Magaz). Traditionally valued for cooling the nervous system and supporting kidney hydration.",
+    "tasteTexture": "Ultra-crisp, light, with a refreshing clean finish.",
+    "features": [
+      "Traditional component of the sacred Char Magaz formula",
+      "Supports skin glow and cellular hydration",
+      "Cleaned, dried, and ready for use in thandai and ladoos"
+    ],
+    "storage": "Keep in a cool dry place.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 35,
+    "name": "Halim Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Ruby garden cress seeds (Asaliya), nature's foremost iron supplement",
+    "badge": "High Iron",
+    "price": 400,
+    "originalPrice": 500,
+    "rating": 4.9,
+    "reviewsCount": 145,
+    "image": "assets/products/halim-seed.jpg",
+    "gallery": [
+      "assets/products/halim-seed.jpg"
+    ],
+    "origin": "Rajasthan, India",
+    "description": "Tiny reddish-brown Garden Cress seeds packed with non-heme iron and folic acid. A trusted maternal and postpartum superfood in Indian tradition.",
+    "tasteTexture": "Pungent, peppery initial crunch that softens when soaked in milk.",
+    "features": [
+      "Contains over 100mg of natural iron per 100g",
+      "Traditional remedy for raising haemoglobin and postnatal recovery",
+      "Cook with ghee and jaggery into therapeutic Halim ladoos"
+    ],
+    "storage": "Airtight jar in a cool, dry area.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 36,
+    "name": "White Sesame Seed",
+    "category": "Superfood Seeds",
+    "tagline": "Pearly white hulled sesame seeds, brimming with plant calcium",
+    "badge": "Bone Strength",
+    "price": 400,
+    "originalPrice": 500,
+    "rating": 4.8,
+    "reviewsCount": 105,
+    "image": "assets/products/white-sesame-seed.jpg",
+    "gallery": [
+      "assets/products/white-sesame-seed.jpg"
+    ],
+    "origin": "Saurashtra, Gujarat, India",
+    "description": "Pearly white machine-cleaned hulled Til seeds. Exceptionally high in plant-based bioavailable calcium and copper for bone and joint resilience.",
+    "tasteTexture": "Nutty, sweet, developing deep fragrant oils when lightly toasted.",
+    "features": [
+      "99.9% Sortex machine cleaned, free from impurities",
+      "Essential for tahini, til laddoos, and Asian cooking",
+      "Natural source of sesamin and sesamolin antioxidants"
+    ],
+    "storage": "Keep in a cool dry container.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 37,
+    "name": "Dried Kiwi",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Dehydrated vibrant green kiwi slices with tangy-sweet tropical zing",
+    "badge": "Vitamin C",
+    "price": 700,
+    "originalPrice": 875,
+    "rating": 4.8,
+    "reviewsCount": 115,
+    "image": "assets/products/dried-kiwi.jpg",
+    "gallery": [
+      "assets/products/dried-kiwi.jpg"
+    ],
+    "origin": "Bay of Plenty, New Zealand & Greece",
+    "description": "Thick, emerald-green kiwi wheels gently dehydrated to concentrate their natural citrus tang, digestive enzymes, and Vitamin C content.",
+    "tasteTexture": "Pleasantly chewy with a burst of tangy tropical kiwi zing.",
+    "features": [
+      "Retains natural emerald color and kiwi seed texture",
+      "Rich in actinidin enzyme that supports protein digestion",
+      "Colourful, crowd-pleasing addition to fruit platters"
+    ],
+    "storage": "Store in a cool, airtight pantry container.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 38,
+    "name": "Dried Cranberry",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Whole ruby cranberries, sweetly tart & loaded with proanthocyanidins",
+    "badge": "UTI Wellness",
+    "price": 900,
+    "originalPrice": 1125,
+    "rating": 4.9,
+    "reviewsCount": 185,
+    "image": "assets/products/dried-cranberry.jpg",
+    "gallery": [
+      "assets/products/dried-cranberry.jpg"
+    ],
+    "origin": "Wisconsin Bogs, USA",
+    "description": "Whole ruby-red cranberries infused with pure apple juice. Renowned for protecting urinary tract health and combating free-radical cellular damage.",
+    "tasteTexture": "Juicy, chewy, with an invigorating balance of tart and sweet.",
+    "features": [
+      "Plump whole sliced berries, never dried out",
+      "High concentration of bioactive proanthocyanidins (PACs)",
+      "Great for salads, muffins, and oat bowls"
+    ],
+    "storage": "Store in a cool dry pantry jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 39,
+    "name": "Dried Blueberry",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Wild Canadian sun-cured blueberries, the ultimate brain antioxidant",
+    "badge": "Brain Berry",
+    "price": 1500,
+    "originalPrice": 1875,
+    "rating": 5,
+    "reviewsCount": 192,
+    "image": "assets/products/dried-blueberry-studio.jpg",
+    "gallery": [
+      "assets/products/dried-blueberry-studio.jpg"
+    ],
+    "origin": "Nova Scotia & Quebec, Canada",
+    "description": "Deep indigo wild blueberries harvested from clean boreal soils. Packed with concentrated anthocyanins for mental sharpness and cardiovascular youth.",
+    "tasteTexture": "Intensely sweet, wild floral berry flavour with a tender bite.",
+    "features": [
+      "Twice the antioxidant capacity of cultivated blueberries",
+      "No artificial food colorings or corn syrup",
+      "Superfood topper for morning muesli and Greek yoghurt"
+    ],
+    "storage": "Refrigerate after opening to preserve delicate berry moisture.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 40,
+    "name": "Dried Cherry",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Tart Montmorency cherries, natural melatonin for deep restorative sleep",
+    "badge": "Sleep Tonic",
+    "price": 900,
+    "originalPrice": 1125,
+    "rating": 4.8,
+    "reviewsCount": 104,
+    "image": "assets/products/dried-cherry.jpg",
+    "gallery": [
+      "assets/products/dried-cherry.jpg"
+    ],
+    "origin": "Michigan Orchards, USA",
+    "description": "Pitted tart Montmorency red cherries. Celebrated by runners and athletes for reducing muscle inflammation and naturally regulating circadian sleep cycles.",
+    "tasteTexture": "Rich, complex tartness balanced with gentle orchard sweetness.",
+    "features": [
+      "Natural source of plant melatonin and anthocyanins",
+      "Accelerates post-exercise muscle recovery",
+      "100% pitted and ready to eat"
+    ],
+    "storage": "Store in a cool, airtight jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 41,
+    "name": "Dried Amla",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Ayurvedic Indian gooseberry candy, supreme Vitamin C immunity shield",
+    "badge": "Immunity Star",
+    "price": 500,
+    "originalPrice": 625,
+    "rating": 4.9,
+    "reviewsCount": 160,
+    "image": "assets/products/dried-amla.jpg",
+    "gallery": [
+      "assets/products/dried-amla.jpg"
+    ],
+    "origin": "Pratapgarh, Uttar Pradesh, India",
+    "description": "Hand-sliced Desi Amla candies lightly candied in pure cane sugar. Delivers twenty times more Vitamin C than oranges while soothing digestion.",
+    "tasteTexture": "Pleasantly sweet with the authentic tangy, astringent kick of fresh Amla.",
+    "features": [
+      "Ancient Rasayana herb for hair, eye, and metabolic longevity",
+      "Rich in heat-stable natural Vitamin C",
+      "Refreshing post-meal digestive candy"
+    ],
+    "storage": "Keep in a dry airtight jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 42,
+    "name": "Dried Pineapple Coin",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Golden sun-dried pineapple rings, chewy, tropical & bromelain-rich",
+    "badge": "Tropical Energy",
+    "price": 800,
+    "originalPrice": 1000,
+    "rating": 4.8,
+    "reviewsCount": 96,
+    "image": "assets/products/dried-pineapple-coin.jpg",
+    "gallery": [
+      "assets/products/dried-pineapple-coin.jpg"
+    ],
+    "origin": "Kerala & Costa Rica Tropical Groves",
+    "description": "Golden rings of sun-ripened pineapple gently sliced and dehydrated without added sugar. Rich in bromelain enzyme for joint comfort and digestion.",
+    "tasteTexture": "Fleshy, chewy, packed with mouthwatering sweet-tart pineapple essence.",
+    "features": [
+      "100% pure pineapple fruit coins, core intact",
+      "Rich in natural digestive bromelain and Vitamin C",
+      "Healthy snack for children and tropical dessert recipes"
+    ],
+    "storage": "Store airtight in a cool dry area.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 43,
+    "name": "Dried Mango Slice",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Succulent Alphonso mango strips, sun-concentrated tropical gold",
+    "badge": "Alphonso Gold",
+    "price": 900,
+    "originalPrice": 1125,
+    "rating": 5,
+    "reviewsCount": 230,
+    "image": "assets/products/dried-mango-slice.jpg",
+    "gallery": [
+      "assets/products/dried-mango-slice.jpg"
+    ],
+    "origin": "Ratnagiri, Maharashtra, India",
+    "description": "Made from real King of Mangoes: mature Ratnagiri Alphonso mangoes sliced and sun-cured. Pure fruit leather texture with intoxicating mango aroma.",
+    "tasteTexture": "Chewy, luscious, intensely rich with real Alphonso floral sweetness.",
+    "features": [
+      "Zero artificial flavourings or yellow food colours",
+      "Packed with Vitamin A, beta-carotene, and dietary fibre",
+      "Year-round taste of genuine summer Alphonso"
+    ],
+    "storage": "Keep in a cool, airtight pantry jar.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 44,
+    "name": "BLACK PLUM",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Tender California prunes, famous for digestive regularity & bone health",
+    "badge": "Gut Harmony",
+    "price": 700,
+    "originalPrice": 875,
+    "rating": 4.8,
+    "reviewsCount": 118,
+    "image": "assets/products/black-plum.webp",
+    "gallery": [
+      "assets/products/black-plum.webp"
+    ],
+    "origin": "Sacramento Valley, California, USA",
+    "description": "Moist, pitted Californian black plums (Prunes). Famous worldwide for promoting natural gut motility, bone density in adults, and heart vitality.",
+    "tasteTexture": "Plump, soft, deep prune sweetness with a gentle fruit tang.",
+    "features": [
+      "Pitted for effortless snacking",
+      "High in sorbitol and soluble pectin fibre for gut harmony",
+      "Rich in Vitamin K and potassium"
+    ],
+    "storage": "Keep sealed in a cool, dry place.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 45,
+    "name": "DRIED STRAWBERRY",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Whole sun-blessed strawberries, sweet, ruby red & intensely fragrant",
+    "badge": "Ruby Sweet",
+    "price": 1000,
+    "originalPrice": 1250,
+    "rating": 4.9,
+    "reviewsCount": 140,
+    "image": "assets/products/dried-strawberry.jpg",
+    "gallery": [
+      "assets/products/dried-strawberry.jpg"
+    ],
+    "origin": "Mahabaleshwar Hills, India",
+    "description": "Whole fresh Mahabaleshwar strawberries gently candied and dehydrated. Captures the romantic sweetness and bright berry perfume in every bite.",
+    "tasteTexture": "Soft, chewy whole berry bursting with sweet strawberry juice essence.",
+    "features": [
+      "Whole berries, not pulped or pressed",
+      "Rich in polyphenols and Vitamin C",
+      "Gourmet partner for chocolate fondue and cereal bowls"
+    ],
+    "storage": "Store in a cool, dry place.",
+    "weights": [
+      {
+        "label": "100 g",
+        "priceMultiplier": 0.1
+      },
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 54,
+    "name": "Dried Khajoor",
+    "category": "Dates",
+    "tagline": "Sun-cured golden Chuara dates, mineral-rich & nutrient-dense",
+    "badge": "Heritage Chuara",
+    "price": 420,
+    "originalPrice": 520,
+    "rating": 4.8,
+    "reviewsCount": 184,
+    "image": "assets/products/dried-khajoor.png",
+    "gallery": [
+      "assets/products/dried-khajoor.png",
+      "assets/products/dried-khajoor.jpg"
+    ],
+    "origin": "Al-Madinah & Heritage Oases",
+    "description": "Selected premium sun-cured yellow Chuara dried dates. Renowned for their firm, chewy texture and concentrated natural sweetness, packed with vital iron, calcium, and dietary minerals.",
+    "tasteTexture": "Naturally sweet, firm bite with deep caramelized notes. Excellent when soaked or simmered in warm spiced milk.",
+    "features": [
+      "Premium sun-cured yellow Chuara dates with rich natural sweetness",
+      "High density of bioavailable iron, potassium, and calcium",
+      "100% natural, zero sulfur or artificial preservatives",
+      "Traditional Ayurvedic vitality food for strength and stamina",
+      "FSSAI Grade AAA certified for purity and cleanliness",
+      "Ideal for soaking, desserts, festive offerings, and milk decoctions"
+    ],
+    "storage": "Store in a cool, dry place in an airtight container.",
+    "weights": [
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 55,
+    "name": "Mixed Fruit",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Gourmet medley of dried kiwi, strawberry, papaya, cranberries & raisins",
+    "badge": "Tropical Medley",
+    "price": 950,
+    "originalPrice": 1200,
+    "rating": 4.9,
+    "reviewsCount": 246,
+    "image": "assets/products/mixed-fruit.png",
+    "gallery": [
+      "assets/products/mixed-fruit.png",
+      "assets/products/mixed-fruit.jpg"
+    ],
+    "origin": "Global Exotic Orchards",
+    "description": "An exquisite gourmet rainbow blend of sun-ripened exotic dried fruits. Featuring vibrant kiwi slices, succulent whole strawberries, sweet tropical papaya cubes, tart cranberries, and plump raisins.",
+    "tasteTexture": "Bursting with juicy, sweet and tangy fruity flavors with contrasting chewy and tender textures.",
+    "features": [
+      "Premium colorful blend of 5+ exotic sun-cured fruits",
+      "Naturally packed with vitamins A & C, bioflavonoids, and antioxidants",
+      "Zero cholesterol, no artificial colors, pure fruit vitality",
+      "Gourmet topping for granolas, smoothie bowls, oatmeal, and cakes",
+      "Nitrogen-flushed resealable pouch to maintain plump softness",
+      "Family-favorite healthy snacking alternative to sugary confections"
+    ],
+    "storage": "Store in a cool dry pantry. Refrigerate after opening to preserve peak freshness.",
+    "weights": [
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 56,
+    "name": "Date Bites",
+    "category": "Dates",
+    "tagline": "Artisan date squares with roasted almonds, cashews & seeds (250g pack)",
+    "badge": "No Added Sugar",
+    "price": 250,
+    "originalPrice": 300,
+    "rating": 4.9,
+    "reviewsCount": 298,
+    "image": "assets/products/date-bites.png",
+    "gallery": [
+      "assets/products/date-bites.png",
+      "assets/products/date-bites.jpg"
+    ],
+    "origin": "Handcrafted Artisan Confectionery",
+    "description": "Artisanal handcrafted sweet squares crafted purely from soft, mashed royal dates and generously folded with slow-roasted California almonds, golden cashews, and crunchy seeds. 100% naturally sweet with zero refined sugar.",
+    "tasteTexture": "Chewy, fudgy date base studded with intensely crunchy roasted nuts and a warm hint of natural cardamom.",
+    "features": [
+      "Crafted from 100% pure dates, zero refined sugar or syrups",
+      "Packed with roasted California almonds, cashews, and seeds",
+      "Clean label, gluten-free, vegan-friendly superfood indulgence",
+      "Sustained clean energy for pre-workout and wholesome mid-day bites",
+      "Individually wrapped bite portions for elegant gifting and on-the-go snacking",
+      "FSSAI certified artisan confectionery"
+    ],
+    "storage": "Store in a cool, dry place. Keep sealed in an airtight jar.",
+    "weights": [
+      {
+        "label": "250 g Box",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  },
+  {
+    "id": 57,
+    "name": "Dried Papaya",
+    "category": "Dried Berries & Fruits",
+    "tagline": "Tender sun-concentrated tropical papaya chunks, naturally sweet & digestive-friendly",
+    "badge": "Tropical Goodness",
+    "price": 650,
+    "originalPrice": 800,
+    "rating": 4.8,
+    "reviewsCount": 156,
+    "image": "assets/products/dried-papaya.png",
+    "gallery": [
+      "assets/products/dried-papaya.png",
+      "assets/products/dried-papaya.jpg"
+    ],
+    "origin": "Tropical Orchards",
+    "description": "Luscious, naturally sweetened tropical papaya cut into chewy bite-sized chunks. Rich in natural papain digestive enzymes, beta-carotene, and dietary fiber.",
+    "tasteTexture": "Pleasantly chewy, soft candy-like texture with vibrant natural tropical papaya sweetness.",
+    "features": [
+      "Premium ripe tropical papaya cured into tender fruit gems",
+      "Rich in natural digestive enzyme papain and Vitamin A",
+      "Delicious on-the-go snack, smoothie bowl topper, and clean confectionery",
+      "100% vegetarian, cholesterol-free exotic dried fruit",
+      "Resealable pouch packaging to maintain moist tenderness"
+    ],
+    "storage": "Store in a cool dry pantry in an airtight container.",
+    "weights": [
+      {
+        "label": "250 g",
+        "priceMultiplier": 0.25
+      },
+      {
+        "label": "500 g",
+        "priceMultiplier": 0.5
+      },
+      {
+        "label": "1 kg",
+        "priceMultiplier": 1
+      }
+    ],
+    "isCloseUp": false
+  }
+]

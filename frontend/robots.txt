@@ -1,0 +1,76 @@
+# ==============================================================================
+# robots.txt for Aula Dates and Dry Fruits (https://aulacart.com/ | https://auladates.com/)
+# Optimized for Google, Bing, Yahoo, Baidu, Brave, DuckDuckGo, Yandex, Apple,
+# and next-generation AI Search Engines (Perplexity, ChatGPT, Claude, Gemini, Copilot).
+# ==============================================================================
+
+# Global Rules for all web crawlers
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /data/
+Disallow: /*?*sort=
+Disallow: /*?*filter=
+
+# Googlebot (Google Search & Discover)
+User-agent: Googlebot
+Allow: /
+Allow: /assets/
+Allow: /data/products.json
+
+# Googlebot Image (Google Images)
+User-agent: Googlebot-Image
+Allow: /assets/
+Allow: /assets/products/
+
+# Bingbot & MSNbot (Microsoft Bing, Yahoo, DuckDuckGo)
+User-agent: Bingbot
+User-agent: msnbot
+User-agent: BingPreview
+Allow: /
+Crawl-delay: 1
+
+# Slurp (Yahoo Search)
+User-agent: Slurp
+Allow: /
+
+# DuckDuckBot (DuckDuckGo)
+User-agent: DuckDuckBot
+Allow: /
+
+# Baiduspider (Baidu Search Engine)
+User-agent: Baiduspider
+User-agent: Baiduspider-image
+User-agent: Baiduspider-video
+Allow: /
+
+# BraveBot (Brave Search Index)
+User-agent: BraveBot
+Allow: /
+
+# Yandex (Yandex Search)
+User-agent: Yandex
+User-agent: YandexBot
+User-agent: YandexImages
+Allow: /
+
+# Applebot (Apple Spotlight & Siri Suggestions)
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+
+# AI Crawlers & Generative Engine Optimization (GEO)
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: FacebookBot
+Allow: /
+
+# XML Sitemap Locations
+Sitemap: https://aulacart.com/sitemap.xml
+Sitemap: https://auladates.com/sitemap.xml
+Sitemap: https://aula-dates-harvest.surge.sh/sitemap.xml

@@ -1,0 +1,26 @@
+{
+  "name": "aula-dates-website",
+  "version": "1.0.0",
+  "description": "Aula Dates & Dry Fruits Erode - Official Web Application and Shopify Theme Bundle",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test:responsive": "playwright test"
+  },
+  "keywords": [
+    "aula-dates",
+    "dry-fruits",
+    "erode",
+    "shopify-theme"
+  ],
+  "author": "Aula Dates & Dry Fruits",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "razorpay": "^2.9.8"
+  }
+}
