@@ -7102,7 +7102,7 @@ function FooterSection({ onNavigate, onOpenQuote, onOpenCrm, onNavigateSection, 
         ),
         // 2. Instagram (Direct crisp inline SVG)
         React.createElement("a", {
-          href: "https://www.instagram.com/aula_dates?utm_source=qr&lqvp=MTVzb2tzZnUwZzZ2cQ%3D%3D",
+          href: "https://www.instagram.com/aula_dates/",
           target: "_blank",
           rel: "noopener noreferrer",
           className: "w-11 h-11 min-w-[44px] min-h-[44px] rounded-xl bg-[#EBDCB9] text-[#181102] flex items-center justify-center hover:opacity-90 shadow-sm transition",
